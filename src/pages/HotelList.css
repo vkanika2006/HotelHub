@@ -319,19 +319,20 @@ select {
     }
 
     .search-box input {
-        width: 100%;
+        width: 400px;
         height: 38px;
+        margin-right: 130px;
         box-sizing: border-box;
-        margin: 0;
     }
 
     .search-box button {
         width: 130px;
-        margin: 0;
+        margin-left: 400px;
+        margin-top: -50px;
     }
 
     select {
-        width: 100%;
+        width: 530px;
         margin-left: 0;
     }
 
@@ -357,7 +358,6 @@ select {
         flex-direction: column;
         align-items: stretch;
         height: auto;
-        min-height: 0;
         padding: 12px;
         gap: 12px;
         border-radius: 18px;
@@ -378,7 +378,7 @@ select {
     .hotel-card p {
         width: 100%;
         height: auto;
-        padding: 0;
+        padding-left: 0;
         margin: 5px 0;
         font-size: 16px;
         box-sizing: border-box;
@@ -389,14 +389,18 @@ select {
         margin: 5px 0;
     }
 
-    #one, #Two {
-        width: 130px;
+    #one{
+        width: 150px;
         margin: 5px 0;
         padding: 10px;
+        margin-left: 70px;
     }
-
     #Two {
-        margin-left: 10px;
+        width: 150px;
+        margin: 5px 0;
+        padding: 10px;
+        margin-left: 270px;
+        margin-top: -57px;
     }
 
     .pagination {
@@ -409,7 +413,7 @@ select {
         padding: 8px 12px;
         font-size: 14px;
     }
-
+   
     .footer {
         padding: 25px 20px;
     }
